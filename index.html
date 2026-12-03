@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Practice web development with interactive multiple-choice questions." />
+    <title>Web Dev Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Learn by choosing</p>
+          <h1>Web Dev Practice</h1>
+        </div>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <section class="prompt-card" aria-live="polite">
+        <div class="quiz-meta">
+          <div class="challenge-badge" id="challenge-badge">Question 01 / 40</div>
+          <p class="score" id="score">Score: 0</p>
+        </div>
+        <p class="prompt-label" id="prompt-label">Web development quiz</p>
+        <h2 id="prompt"></h2>
+        <p class="hint" id="hint">Choose the best answer, then check your answer.</p>
+      </section>
+
+      <form id="quiz-form">
+        <fieldset class="choices" id="choices">
+          <legend class="sr-only">Answer choices</legend>
+        </fieldset>
+        <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
+        <div class="actions">
+          <button class="secondary-button" id="next-question" type="button">Skip question</button>
+          <button class="primary-button" id="check-answer" type="submit">Check answer</button>
+        </div>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
